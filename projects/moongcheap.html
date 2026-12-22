@@ -11,7 +11,7 @@
 </head>
 <body>
   <header class="web-header no-print">
-    <a class="back" href="../index.html#experience">← Projects</a>
+    <a class="back" href="../index.html#works">← 프로젝트 목록</a>
     <div class="actions">
       <a class="link-button" href="https://resume.junu.dev">Resume</a>
       <button type="button" onclick="window.print()">PDF로 인쇄</button>
@@ -64,7 +64,7 @@
         <p class="lead">Cloud 파트 5인 중 <strong>CI/CD 전체</strong>(서비스 컨테이너화 · Jenkins CI · ECR · GitOps · ArgoCD 배포)와 <strong>AI · LLM 서비스 배포</strong>를 맡았습니다.</p>
         <figure class="architecture scope">
           <figcaption>MY SCOPE · CI/CD · GITOPS</figcaption>
-          <div class="arch-scroll">
+          <div class="arch-scroll" tabindex="0" role="region" aria-label="배포 구성도, 좌우로 스크롤 가능">
             <svg viewBox="0 0 980 410" role="img" aria-label="App Repo에서 Jenkins가 이미지를 빌드해 ECR에 Push하고 GitOps Repo의 Image Tag를 갱신하면, EKS 안의 ArgoCD ApplicationSet이 develop과 prod 네임스페이스에 배포하는 구조">
               <defs>
                 <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">

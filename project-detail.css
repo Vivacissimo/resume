@@ -411,3 +411,29 @@ code {
   .flow-note { font-size: 8.2pt; margin-top: 6px; }
   .role-grid + .group-label { margin-top: 12px; }
 }
+
+@media screen {
+  .card, .state-box, .metric, .result-panel, .retro, .system-arch-image { border-radius: 0; }
+  .result-panel p + h3 { margin-top: 24px; }
+  .web-header a, .web-header button { display: inline-flex; align-items: center; min-height: 44px; }
+}
+
+@media screen and (max-width: 620px) {
+  .section-body, .project-hero > *, .section-body > * { min-width: 0; overflow-wrap: anywhere; }
+  .project-hero h1 { font-size: clamp(30px, 9vw, 38px); }
+  .section-body p, .section-body li { font-size: 16px; line-height: 1.75; }
+  .system-arch-image img { width: 100%; height: auto; }
+}
+
+@media screen and (max-width: 800px) {
+  .architecture.scope figcaption::after {
+    content: "좌우로 밀어 전체 구성도를 확인하세요.";
+    display: block;
+    margin-top: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0;
+  }
+  .evidence-table th { width: 26%; padding-inline: 4px; }
+  .evidence-table td { padding-inline: 8px; }
+}
